@@ -5,7 +5,7 @@
     "_zengl": "cp313/zengl-2.7.2-<abi>-<abi>-<api>.whl",
     "bidi": "pkg/python_bidi-0.4.2-py2.py3-none-any.whl",
     "cffi": "cp313/cffi-2.0.1.dev0-<abi>-<abi>-<api>.whl",
-    "cv2": "pkg/opencv_python-4.8.0.76-<abi>-<abi>-emscripten_3_1_46_wasm32.whl",
+    "cv2": "pkg/opencv_python-4.8.0.76-cp311-cp311-emscripten_3_1_46_wasm32.whl",
     "direct": "cp313-0.9.3/panda3d-1.11.0-<abi>-<abi>-<api>.whl",
     "glm": "cp313/pyglm-2.8.3-<abi>-<abi>-<api>.whl",
     "harfang": "abi3/harfang-3.2.7-cp32-abi3-wasm32_bi_emscripten.whl",
